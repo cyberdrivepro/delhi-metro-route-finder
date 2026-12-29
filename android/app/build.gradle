@@ -1,0 +1,48 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "in.surajmodi.metro"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "in.cyber.metrofinding"
+        minSdk 24
+        targetSdk 34
+        versionCode 8
+        versionName "3.3.0"
+    }
+
+    signingConfigs {
+        release {
+            def ks = file("../metro-release.jks")
+            def ksPropsFile = file("../keystore.properties")
+            if (ks.exists() && ksPropsFile.exists()) {
+                def props = new Properties()
+                props.load(new FileInputStream(ksPropsFile))
+                storeFile ks
+                storePassword props.getProperty("storePassword")
+                keyAlias props.getProperty("keyAlias")
+                keyPassword props.getProperty("keyPassword")
+                enableV1Signing true
+                enableV2Signing true
+                enableV3Signing true
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (file("../metro-release.jks").exists() && file("../keystore.properties").exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+}

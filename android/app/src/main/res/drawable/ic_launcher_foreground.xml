@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sleek Metro Track Base -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF4D00"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M39,74 L30,88 M69,74 L78,88 M34,83 L74,83" />
+    <!-- Metro Train Body -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M38,22 L70,22 Q78,22 78,30 L78,64 Q78,73 69,73 L39,73 Q30,73 30,64 L30,30 Q30,22 38,22 Z" />
+    <!-- Panoramic Windshield -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M38,31 L70,31 Q72,31 72,33 L72,48 Q72,50 70,50 L38,50 Q36,50 36,48 L36,33 Q36,31 38,31 Z" />
+    <!-- Stylized M Accent Inside Windshield -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M43,45 L43,36 L54,43 L65,36 L65,45" />
+    <!-- Left Cyan Headlight -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M41,61 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Right Orange Headlight -->
+    <path
+        android:fillColor="#FF4D00"
+        android:pathData="M67,61 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Destination Strip -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M49,59 L59,59 L59,63 L49,63 Z" />
+</vector>

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "3.0.0",
+  "datasetVersion": "2026-12-24",
+  "source": "MyMetro.in, OpenStreetMap contributors (ODbL)",
+  "lastUpdated": "2026-12-24",
+  "verificationStatus": "user_configurable",
+  "note": "Configure region-appropriate official emergency numbers and trusted contacts locally.",
+  "contacts": [
+    {
+      "id": "emg-1",
+      "label": "National Emergency (India)",
+      "number": "112",
+      "category": "emergency",
+      "configurable": true
+    },
+    {
+      "id": "emg-2",
+      "label": "Police",
+      "number": "100",
+      "category": "police",
+      "configurable": true
+    },
+    {
+      "id": "emg-3",
+      "label": "Ambulance",
+      "number": "108",
+      "category": "medical",
+      "configurable": true
+    },
+    {
+      "id": "emg-4",
+      "label": "Fire",
+      "number": "101",
+      "category": "fire",
+      "configurable": true
+    }
+  ]
+}

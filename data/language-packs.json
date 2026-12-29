@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "3.0.0",
+  "datasetVersion": "2026-12-24",
+  "source": "MyMetro.in, OpenStreetMap contributors (ODbL)",
+  "lastUpdated": "2026-12-24",
+  "verificationStatus": "bundled_local",
+  "languages": [
+    "hinglish",
+    "hi",
+    "en"
+  ]
+}

@@ -1,0 +1,19 @@
+# Signing keys & local environment
+*.jks
+*.keystore
+android/keystore.properties
+android/local.properties
+
+# Gradle & Android build outputs
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.aab
+
+# OS & tool caches
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db

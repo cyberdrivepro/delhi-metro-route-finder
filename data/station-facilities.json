@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "3.0.0",
+  "datasetVersion": "2026-12-24",
+  "source": "MyMetro.in, OpenStreetMap contributors (ODbL)",
+  "lastUpdated": "2026-12-24",
+  "verificationStatus": "unverified_external_required",
+  "note": "Verified lifts, escalators, washrooms, parking, feeder buses require authoritative station audit data.",
+  "facilities": {}
+}

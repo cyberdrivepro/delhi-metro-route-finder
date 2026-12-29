@@ -1,0 +1,11 @@
+{
+  "appName": "Metro Finding",
+  "developer": "Suraj (@cyberexpert)",
+  "appVersion": "3.2.0",
+  "versionCode": 7,
+  "datasetVersion": "2026-12-24",
+  "changelog": "Metro Finding v3.2.0: 2-language UI (English & Hindi), fuzzy station search, Top-3 Nearest Metro stations, offline Satellite map terrain, native Android GPS hybrid, and keyboard-safe UX.",
+  "datasetUrl": "https://guava.tail5131db.ts.net/metro/metro-data.json",
+  "apkUrl": "https://guava.tail5131db.ts.net/metro/Metro-Finding-latest.apk",
+  "mandatory": false
+}

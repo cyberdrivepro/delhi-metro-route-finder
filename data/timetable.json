@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "3.0.0",
+  "datasetVersion": "2026-12-24",
+  "source": "MyMetro.in, OpenStreetMap contributors (ODbL)",
+  "lastUpdated": "2026-12-24",
+  "verificationStatus": "general_window_only",
+  "operatingWindow": {
+    "firstApprox": "05:30",
+    "lastApprox": "23:30",
+    "note": "General network window only; station-specific schedules require verified timetable data."
+  },
+  "schedules": {}
+}

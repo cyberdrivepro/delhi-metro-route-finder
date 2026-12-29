@@ -1,0 +1,11 @@
+#!/bin/sh
+# Gradle wrapper bootstrap script (requires gradle or gradle-wrapper.jar when running offline).
+DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+if [ -f "$DIR/gradle/wrapper/gradle-wrapper.jar" ]; then
+  exec java -Xmx64m -Xms64m -jar "$DIR/gradle/wrapper/gradle-wrapper.jar" "$@"
+elif command -v gradle >/dev/null 2>&1; then
+  exec gradle "$@"
+else
+  echo "Neither gradle-wrapper.jar nor system 'gradle' found. Open android/ in Android Studio or run 'gradle wrapper'." >&2
+  exit 1
+fi

@@ -1,0 +1,17 @@
+{
+  "name": "Metro Finding",
+  "short_name": "Metro Finding",
+  "description": "Metro Finding — Offline-first Delhi Metro route finder, SVG & satellite map, live tracker & OTA updates by Suraj (@cyberexpert).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1d1d1f",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230f172a'/%3E%3Crect x='30' y='20' width='68' height='70' rx='18' fill='%23f8fafc'/%3E%3Crect x='40' y='34' width='48' height='22' rx='6' fill='%230f172a'/%3E%3Ccircle cx='46' cy='72' r='6' fill='%2322d3ee'/%3E%3Ccircle cx='82' cy='72' r='6' fill='%23ff4d00'/%3E%3Cpath d='M44 90l-12 18M84 90l12 18M38 103h52' stroke='%23ff4d00' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

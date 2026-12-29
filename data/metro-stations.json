@@ -1,0 +1,3061 @@
+{
+  "schemaVersion": "3.0.0",
+  "datasetVersion": "2026-12-24",
+  "source": "MyMetro.in, OpenStreetMap contributors (ODbL)",
+  "lastUpdated": "2026-12-24",
+  "verificationStatus": "verified_from_source_dataset",
+  "stations": [
+    {
+      "id": "DM-001",
+      "name": "Dilshad Garden",
+      "hi": "दिलशाद गार्डन",
+      "lat": 28.675991,
+      "lng": 77.321495,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-002",
+      "name": "Jhilmil",
+      "hi": "झिलमिल",
+      "lat": 28.675648,
+      "lng": 77.312393,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-003",
+      "name": "Mansarovar Park",
+      "hi": "मानसरोवर पार्क",
+      "lat": 28.675352,
+      "lng": 77.301178,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-004",
+      "name": "Shahdara",
+      "hi": "शाहदरा",
+      "lat": 28.673531,
+      "lng": 77.28727,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-005",
+      "name": "Welcome",
+      "hi": "वेलकम",
+      "lat": 28.671986,
+      "lng": 77.277931,
+      "lines": [
+        "Red Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-006",
+      "name": "Seelampur",
+      "hi": "सीलमपुर",
+      "lat": 28.670324,
+      "lng": 77.267311,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-007",
+      "name": "Shastri Park",
+      "hi": "शास्त्री पार्क",
+      "lat": 28.668451,
+      "lng": 77.250404,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-008",
+      "name": "Kashmere Gate",
+      "hi": "कश्मीरी गेट",
+      "lat": 28.667879,
+      "lng": 77.228012,
+      "lines": [
+        "Red Line",
+        "Yellow Line",
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-009",
+      "name": "Tis Hazari",
+      "hi": "तीस हजारी",
+      "lat": 28.667137,
+      "lng": 77.216721,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-010",
+      "name": "Pulbangash",
+      "hi": "पुलबंगश",
+      "lat": 28.66571,
+      "lng": 77.206329,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-011",
+      "name": "Pratap Nagar",
+      "hi": "प्रताप नगर",
+      "lat": 28.666632,
+      "lng": 77.196869,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-012",
+      "name": "Shastri Nagar",
+      "hi": "शास्त्री नगर",
+      "lat": 28.670135,
+      "lng": 77.181679,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-013",
+      "name": "Inderlok",
+      "hi": "इन्द्रलोक",
+      "lat": 28.673452,
+      "lng": 77.170235,
+      "lines": [
+        "Red Line",
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-014",
+      "name": "Kanhaiya Nagar",
+      "hi": "कन्हैया नगर",
+      "lat": 28.682386,
+      "lng": 77.162552,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-015",
+      "name": "Keshav Puram",
+      "hi": "केशव पुरम",
+      "lat": 28.688944,
+      "lng": 77.161774,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-016",
+      "name": "Netaji Subhash Place",
+      "hi": "नेताजी सुभाष प्लेस",
+      "lat": 28.695637,
+      "lng": 77.152428,
+      "lines": [
+        "Red Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-017",
+      "name": "Kohat Enclave",
+      "hi": "कोहाट एन्क्लेव",
+      "lat": 28.697943,
+      "lng": 77.140465,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-018",
+      "name": "Madhuban Chowk",
+      "hi": "मधुबन चौक",
+      "lat": 28.70318,
+      "lng": 77.132355,
+      "lines": [
+        "Red Line",
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-019",
+      "name": "Rohini",
+      "hi": "रोहिणी",
+      "lat": 28.707941,
+      "lng": 77.125732,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-020",
+      "name": "Dr. Baba Saheb Ambedkar Hospital",
+      "hi": "डॉ. बाबा साहेब अंबेडकर हॉस्पिटल",
+      "lat": 28.715008,
+      "lng": 77.115746,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-021",
+      "name": "Rithala",
+      "hi": "रिठाला",
+      "lat": 28.720821,
+      "lng": 77.105042,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-022",
+      "name": "Mundka",
+      "hi": "मुंडका",
+      "lat": 28.682411,
+      "lng": 77.028282,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-023",
+      "name": "Rajdhani Park",
+      "hi": "राजधानी पार्क",
+      "lat": 28.682217,
+      "lng": 77.043869,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-024",
+      "name": "Nangloi Railway Station",
+      "hi": "नांगलोई रेलवे स्टेशन",
+      "lat": 28.682091,
+      "lng": 77.05619,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-025",
+      "name": "Nangloi",
+      "hi": "नांगलोई",
+      "lat": 28.682356,
+      "lng": 77.064728,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-026",
+      "name": "Maharaja Surajmal Stadium",
+      "hi": "महाराजा सूरजमल स्टेडियम",
+      "lat": 28.681833,
+      "lng": 77.073891,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-027",
+      "name": "Udyog Nagar",
+      "hi": "उद्योग नगर",
+      "lat": 28.681047,
+      "lng": 77.078674,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-028",
+      "name": "Peeragarhi",
+      "hi": "पीरागढ़ी",
+      "lat": 28.67972,
+      "lng": 77.092491,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-029",
+      "name": "Paschim Vihar West",
+      "hi": "पश्चिम विहार पश्चिम",
+      "lat": 28.678539,
+      "lng": 77.102119,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-030",
+      "name": "Paschim Vihar East",
+      "hi": "पश्चिम विहार पूर्व",
+      "lat": 28.677305,
+      "lng": 77.112251,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-031",
+      "name": "Madipur",
+      "hi": "मादीपुर",
+      "lat": 28.676418,
+      "lng": 77.117294,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-032",
+      "name": "Shivaji Park",
+      "hi": "शिवाजी पार्क",
+      "lat": 28.674965,
+      "lng": 77.128258,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-033",
+      "name": "Punjabi Bagh",
+      "hi": "पंजाबी बाग",
+      "lat": 28.672943,
+      "lng": 77.146011,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-034",
+      "name": "Ashok Park Main",
+      "hi": "अशोक पार्क मेन",
+      "lat": 28.671572,
+      "lng": 77.155159,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-035",
+      "name": "Satguru Ram Singh Marg",
+      "hi": "सतगुरु राम सिंह मार्ग",
+      "lat": 28.662188,
+      "lng": 77.157829,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-036",
+      "name": "Samaypur Badli",
+      "hi": "समयपुर बादली",
+      "lat": 28.744639,
+      "lng": 77.138299,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-037",
+      "name": "Rohini Sector 18-19",
+      "hi": "रोहिणी सेक्टर 18-19",
+      "lat": 28.738375,
+      "lng": 77.139816,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-038",
+      "name": "Haiderpur Badli Mor",
+      "hi": "हैदरपुर बादली मोड़",
+      "lat": 28.729672,
+      "lng": 77.148915,
+      "lines": [
+        "Yellow Line",
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-039",
+      "name": "Jahangirpuri",
+      "hi": "जहांगीरपुरी",
+      "lat": 28.72818,
+      "lng": 77.16124,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-040",
+      "name": "Adarsh Nagar",
+      "hi": "आदर्श नगर",
+      "lat": 28.71658,
+      "lng": 77.170422,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-041",
+      "name": "Azadpur",
+      "hi": "आजादपुर",
+      "lat": 28.707287,
+      "lng": 77.179863,
+      "lines": [
+        "Yellow Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-042",
+      "name": "Model Town",
+      "hi": "मॉडल टाउन",
+      "lat": 28.702833,
+      "lng": 77.193764,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-043",
+      "name": "Guru Teg Bahadur Nagar",
+      "hi": "गुरु तेग बहादुर नगर",
+      "lat": 28.698195,
+      "lng": 77.206985,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-044",
+      "name": "Vishwavidyalaya",
+      "hi": "विश्वविद्यालय",
+      "lat": 28.694765,
+      "lng": 77.212418,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-045",
+      "name": "Vidhan Sabha",
+      "hi": "विधान सभा",
+      "lat": 28.687845,
+      "lng": 77.221626,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-046",
+      "name": "Civil Lines",
+      "hi": "सिविल लाइंस",
+      "lat": 28.676945,
+      "lng": 77.224953,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-047",
+      "name": "Chandni Chowk",
+      "hi": "चांदनी चौक",
+      "lat": 28.656443,
+      "lng": 77.229218,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-048",
+      "name": "Chawri Bazar",
+      "hi": "चावड़ी बाजार",
+      "lat": 28.649635,
+      "lng": 77.22628,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-049",
+      "name": "New Delhi",
+      "hi": "नई दिल्ली",
+      "lat": 28.642944,
+      "lng": 77.222351,
+      "lines": [
+        "Yellow Line",
+        "Airport Express"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-050",
+      "name": "Rajiv Chowk",
+      "hi": "राजीव चौक",
+      "lat": 28.632896,
+      "lng": 77.219574,
+      "lines": [
+        "Yellow Line",
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-051",
+      "name": "Patel Chowk",
+      "hi": "पटेल चौक",
+      "lat": 28.622967,
+      "lng": 77.212288,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-052",
+      "name": "Central Secretariat",
+      "hi": "केन्द्रीय सचिवालय",
+      "lat": 28.614973,
+      "lng": 77.212029,
+      "lines": [
+        "Yellow Line",
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-053",
+      "name": "Seva Teerth",
+      "hi": "सेवा तीर्थ",
+      "lat": 28.611525,
+      "lng": 77.210052,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-054",
+      "name": "Lok Kalyan Marg",
+      "hi": "लोक कल्याण मार्ग",
+      "lat": 28.597519,
+      "lng": 77.209122,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-055",
+      "name": "Jor Bagh",
+      "hi": "जोर बाग",
+      "lat": 28.587234,
+      "lng": 77.212662,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-056",
+      "name": "Dilli Haat - INA",
+      "hi": "दिल्ली हाट-आईएनए",
+      "lat": 28.575195,
+      "lng": 77.209473,
+      "lines": [
+        "Yellow Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-057",
+      "name": "AIIMS",
+      "hi": "एम्स",
+      "lat": 28.568199,
+      "lng": 77.207947,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-058",
+      "name": "Green Park",
+      "hi": "ग्रीन पार्क",
+      "lat": 28.559853,
+      "lng": 77.206902,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-059",
+      "name": "Hauz Khas",
+      "hi": "हौज खास",
+      "lat": 28.543346,
+      "lng": 77.206673,
+      "lines": [
+        "Yellow Line",
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-060",
+      "name": "Malviya Nagar",
+      "hi": "मालवीय नगर",
+      "lat": 28.52817,
+      "lng": 77.205612,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-061",
+      "name": "Saket",
+      "hi": "साकेत",
+      "lat": 28.520638,
+      "lng": 77.199379,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-062",
+      "name": "Qutab Minar",
+      "hi": "कुतुब मीनार",
+      "lat": 28.512714,
+      "lng": 77.185791,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-063",
+      "name": "Chhatarpur",
+      "hi": "छतरपुर",
+      "lat": 28.506584,
+      "lng": 77.174866,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-064",
+      "name": "Sultanpur",
+      "hi": "सुल्तानपुर",
+      "lat": 28.499214,
+      "lng": 77.161362,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-065",
+      "name": "Ghitorni",
+      "hi": "घिटोरनी",
+      "lat": 28.49383,
+      "lng": 77.149071,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-066",
+      "name": "Arjan Garh",
+      "hi": "अर्जन गढ़",
+      "lat": 28.48082,
+      "lng": 77.12587,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-067",
+      "name": "Guru Dronacharya",
+      "hi": "गुरु द्रोणाचार्य",
+      "lat": 28.482075,
+      "lng": 77.102219,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-068",
+      "name": "Sikanderpur",
+      "hi": "सिकंदरपुर",
+      "lat": 28.481352,
+      "lng": 77.092995,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-069",
+      "name": "MG Road",
+      "hi": "एम.जी. रोड",
+      "lat": 28.47967,
+      "lng": 77.080444,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-070",
+      "name": "IFFCO Chowk",
+      "hi": "इफको चौक",
+      "lat": 28.472137,
+      "lng": 77.072502,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-071",
+      "name": "Millennium City Centre Gurugram",
+      "hi": "मिलेनियम सिटी सेंटर गुरुग्राम",
+      "lat": 28.459118,
+      "lng": 77.072586,
+      "lines": [
+        "Yellow Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-072",
+      "name": "Vaishali",
+      "hi": "वैशाली",
+      "lat": 28.650059,
+      "lng": 77.337608,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-073",
+      "name": "Kaushambi",
+      "hi": "कौशांबी",
+      "lat": 28.645428,
+      "lng": 77.322273,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-074",
+      "name": "Anand Vihar ISBT",
+      "hi": "आनंद विहार आईएसबीटी",
+      "lat": 28.647005,
+      "lng": 77.316185,
+      "lines": [
+        "Blue Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-075",
+      "name": "Karkarduma",
+      "hi": "कड़कड़डूमा",
+      "lat": 28.648653,
+      "lng": 77.304581,
+      "lines": [
+        "Blue Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-076",
+      "name": "Preet Vihar",
+      "hi": "प्रीत विहार",
+      "lat": 28.641352,
+      "lng": 77.295158,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-077",
+      "name": "Nirman Vihar",
+      "hi": "निर्माण विहार",
+      "lat": 28.637049,
+      "lng": 77.287872,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-078",
+      "name": "Laxmi Nagar",
+      "hi": "लक्ष्मी नगर",
+      "lat": 28.629843,
+      "lng": 77.276428,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-079",
+      "name": "Noida City Centre",
+      "hi": "नोएडा सिटी सेंटर",
+      "lat": 28.574593,
+      "lng": 77.356117,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-080",
+      "name": "Golf Course",
+      "hi": "गोल्फ कोर्स",
+      "lat": 28.566917,
+      "lng": 77.345726,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-081",
+      "name": "Botanical Garden",
+      "hi": "बॉटेनिकल गार्डन",
+      "lat": 28.564198,
+      "lng": 77.334656,
+      "lines": [
+        "Blue Line",
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-082",
+      "name": "Noida Sector 18",
+      "hi": "नोएडा सेक्टर 18",
+      "lat": 28.570843,
+      "lng": 77.326088,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-083",
+      "name": "Noida Sector 16",
+      "hi": "नोएडा सेक्टर 16",
+      "lat": 28.577921,
+      "lng": 77.318115,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-084",
+      "name": "Noida Sector 15",
+      "hi": "नोएडा सेक्टर 15",
+      "lat": 28.585018,
+      "lng": 77.311584,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-085",
+      "name": "New Ashok Nagar",
+      "hi": "न्यू अशोक नगर",
+      "lat": 28.58847,
+      "lng": 77.30146,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-086",
+      "name": "Mayur Vihar Extension",
+      "hi": "मयूर विहार एक्सटेंशन",
+      "lat": 28.594124,
+      "lng": 77.294495,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-087",
+      "name": "Mayur Vihar-I",
+      "hi": "मयूर विहार-1",
+      "lat": 28.604425,
+      "lng": 77.289421,
+      "lines": [
+        "Blue Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-088",
+      "name": "Akshardham",
+      "hi": "अक्षरधाम",
+      "lat": 28.618364,
+      "lng": 77.279816,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-089",
+      "name": "Yamuna Bank",
+      "hi": "यमुना बैंक",
+      "lat": 28.623178,
+      "lng": 77.267937,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-090",
+      "name": "Indraprastha",
+      "hi": "इन्द्रप्रस्थ",
+      "lat": 28.620272,
+      "lng": 77.250076,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-091",
+      "name": "Supreme Court",
+      "hi": "सुप्रीम कोर्ट",
+      "lat": 28.623438,
+      "lng": 77.2425,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-092",
+      "name": "Mandi House",
+      "hi": "मंडी हाउस",
+      "lat": 28.625816,
+      "lng": 77.234726,
+      "lines": [
+        "Blue Line",
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-093",
+      "name": "Barakhamba Road",
+      "hi": "बाराखंबा रोड",
+      "lat": 28.629662,
+      "lng": 77.224876,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-094",
+      "name": "Ramakrishna Ashram Marg",
+      "hi": "रामकृष्ण आश्रम मार्ग",
+      "lat": 28.639217,
+      "lng": 77.206291,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-095",
+      "name": "Jhandewalan",
+      "hi": "झंडेवालान",
+      "lat": 28.644312,
+      "lng": 77.199791,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-096",
+      "name": "Karol Bagh",
+      "hi": "करोल बाग",
+      "lat": 28.643925,
+      "lng": 77.188416,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-097",
+      "name": "Rajendra Place",
+      "hi": "राजेन्द्र प्लेस",
+      "lat": 28.642477,
+      "lng": 77.178279,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-098",
+      "name": "Patel Nagar",
+      "hi": "पटेल नगर",
+      "lat": 28.645037,
+      "lng": 77.167046,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-099",
+      "name": "Shadipur",
+      "hi": "शादीपुर",
+      "lat": 28.65143,
+      "lng": 77.156021,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-100",
+      "name": "Kirti Nagar",
+      "hi": "कीर्ति नगर",
+      "lat": 28.655773,
+      "lng": 77.148499,
+      "lines": [
+        "Blue Line",
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-101",
+      "name": "Moti Nagar",
+      "hi": "मोती नगर",
+      "lat": 28.657803,
+      "lng": 77.140488,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-102",
+      "name": "Ramesh Nagar",
+      "hi": "रमेश नगर",
+      "lat": 28.652809,
+      "lng": 77.131462,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-103",
+      "name": "Rajouri Garden",
+      "hi": "राजौरी गार्डन",
+      "lat": 28.649157,
+      "lng": 77.122749,
+      "lines": [
+        "Blue Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-104",
+      "name": "Tagore Garden",
+      "hi": "टैगोर गार्डन",
+      "lat": 28.643795,
+      "lng": 77.112747,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-105",
+      "name": "Subhash Nagar",
+      "hi": "सुभाष नगर",
+      "lat": 28.640381,
+      "lng": 77.10273,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-106",
+      "name": "Tilak Nagar",
+      "hi": "तिलक नगर",
+      "lat": 28.636568,
+      "lng": 77.096336,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-107",
+      "name": "Janakpuri East",
+      "hi": "जनकपुरी पूर्व",
+      "lat": 28.633121,
+      "lng": 77.086578,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-108",
+      "name": "Janakpuri West",
+      "hi": "जनकपुरी पश्चिम",
+      "lat": 28.629637,
+      "lng": 77.077866,
+      "lines": [
+        "Blue Line",
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-109",
+      "name": "Uttam Nagar East",
+      "hi": "उत्तम नगर पूर्व",
+      "lat": 28.624643,
+      "lng": 77.063126,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-110",
+      "name": "Uttam Nagar West",
+      "hi": "उत्तम नगर पश्चिम",
+      "lat": 28.621672,
+      "lng": 77.055664,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-111",
+      "name": "Nawada",
+      "hi": "नवादा",
+      "lat": 28.620222,
+      "lng": 77.044991,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-112",
+      "name": "Dwarka Mor",
+      "hi": "द्वारका मोड़",
+      "lat": 28.619366,
+      "lng": 77.033188,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-113",
+      "name": "Dwarka - Kakrola",
+      "hi": "द्वारका-ककरोला",
+      "lat": 28.614899,
+      "lng": 77.022629,
+      "lines": [
+        "Blue Line",
+        "Grey Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-114",
+      "name": "Dwarka Sector - 14",
+      "hi": "द्वारका सेक्टर 14",
+      "lat": 28.602232,
+      "lng": 77.02594,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-115",
+      "name": "Dwarka Sector - 13",
+      "hi": "द्वारका सेक्टर 13",
+      "lat": 28.59705,
+      "lng": 77.033043,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-116",
+      "name": "Dwarka Sector - 12",
+      "hi": "द्वारका सेक्टर 12",
+      "lat": 28.592234,
+      "lng": 77.040558,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-117",
+      "name": "Dwarka Sector - 11",
+      "hi": "द्वारका सेक्टर 11",
+      "lat": 28.58642,
+      "lng": 77.049255,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-118",
+      "name": "Dwarka Sector - 10",
+      "hi": "द्वारका सेक्टर 10",
+      "lat": 28.581108,
+      "lng": 77.05719,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-119",
+      "name": "Dwarka Sector - 9",
+      "hi": "द्वारका सेक्टर 9",
+      "lat": 28.574284,
+      "lng": 77.065086,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-120",
+      "name": "Dwarka Sector - 8",
+      "hi": "द्वारका सेक्टर 8",
+      "lat": 28.565706,
+      "lng": 77.064896,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-121",
+      "name": "Dwarka Sector - 21",
+      "hi": "द्वारका सेक्टर 21",
+      "lat": 28.552322,
+      "lng": 77.056198,
+      "lines": [
+        "Blue Line",
+        "Airport Express"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-122",
+      "name": "ITO",
+      "hi": "आईटीओ",
+      "lat": 28.627205,
+      "lng": 77.240952,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-123",
+      "name": "Janpath",
+      "hi": "जनपथ",
+      "lat": 28.62405,
+      "lng": 77.219231,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-124",
+      "name": "Khan Market",
+      "hi": "खान मार्केट",
+      "lat": 28.602682,
+      "lng": 77.228096,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-125",
+      "name": "Jawahar Lal Nehru Stadium",
+      "hi": "जवाहरलाल नेहरू स्टेडियम",
+      "lat": 28.590475,
+      "lng": 77.23307,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-126",
+      "name": "Jangpura",
+      "hi": "जंगपुरा",
+      "lat": 28.583231,
+      "lng": 77.239662,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-127",
+      "name": "Lajpat Nagar",
+      "hi": "लाजपत नगर",
+      "lat": 28.570705,
+      "lng": 77.233124,
+      "lines": [
+        "Violet Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-128",
+      "name": "Moolchand",
+      "hi": "मूलचंद",
+      "lat": 28.564629,
+      "lng": 77.234222,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-129",
+      "name": "Kailash Colony",
+      "hi": "कैलाश कॉलोनी",
+      "lat": 28.554617,
+      "lng": 77.239738,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-130",
+      "name": "Nehru Place",
+      "hi": "नेहरू प्लेस",
+      "lat": 28.551134,
+      "lng": 77.251511,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-131",
+      "name": "Kalkaji Mandir",
+      "hi": "कालकाजी मंदिर",
+      "lat": 28.549532,
+      "lng": 77.258789,
+      "lines": [
+        "Violet Line",
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-132",
+      "name": "Govind Puri",
+      "hi": "गोविंदपुरी",
+      "lat": 28.544413,
+      "lng": 77.264259,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-133",
+      "name": "Harkesh Nagar Okhla",
+      "hi": "हरकेश नगर ओखला",
+      "lat": 28.543194,
+      "lng": 77.275955,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-134",
+      "name": "Jasola-Apollo",
+      "hi": "जसोला-अपोलो",
+      "lat": 28.538084,
+      "lng": 77.285538,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-135",
+      "name": "Sarita Vihar",
+      "hi": "सरिता विहार",
+      "lat": 28.528622,
+      "lng": 77.288345,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-136",
+      "name": "Mohan Estate",
+      "hi": "मोहन एस्टेट",
+      "lat": 28.51959,
+      "lng": 77.294518,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-137",
+      "name": "Tughlakabad Station",
+      "hi": "तुगलकाबाद स्टेशन",
+      "lat": 28.502232,
+      "lng": 77.29866,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-138",
+      "name": "Badarpur Border",
+      "hi": "बदरपुर बॉर्डर",
+      "lat": 28.4932,
+      "lng": 77.30085,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-139",
+      "name": "Sarai",
+      "hi": "सराय",
+      "lat": 28.47794,
+      "lng": 77.304932,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-140",
+      "name": "NHPC Chowk",
+      "hi": "एनएचपीसी चौक",
+      "lat": 28.457775,
+      "lng": 77.307337,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-141",
+      "name": "Mewala Maharajpur",
+      "hi": "मेवला महाराजपुर",
+      "lat": 28.4485,
+      "lng": 77.308098,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-142",
+      "name": "Sector-28",
+      "hi": "सेक्टर 28",
+      "lat": 28.438156,
+      "lng": 77.309006,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-143",
+      "name": "Badkal Mor",
+      "hi": "बड़कल मोड़",
+      "lat": 28.422707,
+      "lng": 77.310234,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-144",
+      "name": "Old Faridabad",
+      "hi": "ओल्ड फरीदाबाद",
+      "lat": 28.412172,
+      "lng": 77.311272,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-145",
+      "name": "Neelam Chowk Ajronda",
+      "hi": "नीलम चौक अजरौंदा",
+      "lat": 28.397488,
+      "lng": 77.312374,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-146",
+      "name": "Bata Chowk",
+      "hi": "बाटा चौक",
+      "lat": 28.385832,
+      "lng": 77.313406,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-147",
+      "name": "Escorts Mujesar",
+      "hi": "एस्कॉर्ट्स मुजेसर",
+      "lat": 28.370199,
+      "lng": 77.315002,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-148",
+      "name": "Sikanderpur (Rapid Metro)",
+      "hi": "सिकंदरपुर (रैपिड मेट्रो)",
+      "lat": 28.480833,
+      "lng": 77.094246,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-149",
+      "name": "Phase 2 (Rapid Metro)",
+      "hi": "फेज 2 (रैपिड मेट्रो)",
+      "lat": 28.488371,
+      "lng": 77.092865,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-150",
+      "name": "Belvedere Towers (Rapid Metro)",
+      "hi": "बेल्वेडियर टावर्स (रैपिड मेट्रो)",
+      "lat": 28.492065,
+      "lng": 77.088142,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-151",
+      "name": "Cyber City (Rapid Metro)",
+      "hi": "साइबर सिटी (रैपिड मेट्रो)",
+      "lat": 28.498478,
+      "lng": 77.089088,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-152",
+      "name": "Moulsari Avenue (Rapid Metro)",
+      "hi": "मौलसरी एवेन्यू (रैपिड मेट्रो)",
+      "lat": 28.501572,
+      "lng": 77.094536,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-153",
+      "name": "Phase 3 (Rapid Metro)",
+      "hi": "फेज 3 (रैपिड मेट्रो)",
+      "lat": 28.494329,
+      "lng": 77.093552,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-154",
+      "name": "IGI Airport",
+      "hi": "आईजीआई एयरपोर्ट (टर्मिनल 3)",
+      "lat": 28.554869,
+      "lng": 77.087921,
+      "lines": [
+        "Airport Express"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-155",
+      "name": "Delhi Aerocity",
+      "hi": "दिल्ली एयरोसिटी",
+      "lat": 28.548792,
+      "lng": 77.120743,
+      "lines": [
+        "Airport Express"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-156",
+      "name": "Dhaula Kuan",
+      "hi": "धौला कुआँ",
+      "lat": 28.591776,
+      "lng": 77.161545,
+      "lines": [
+        "Airport Express"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-157",
+      "name": "Shivaji Stadium",
+      "hi": "शिवाजी स्टेडियम",
+      "lat": 28.629007,
+      "lng": 77.209213,
+      "lines": [
+        "Airport Express"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-158",
+      "name": "Delhi Gate",
+      "hi": "दिल्ली गेट",
+      "lat": 28.640488,
+      "lng": 77.240303,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-159",
+      "name": "Jama Masjid",
+      "hi": "जामा मस्जिद",
+      "lat": 28.650393,
+      "lng": 77.237556,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-160",
+      "name": "Lal Quila",
+      "hi": "लाल किला",
+      "lat": 28.657576,
+      "lng": 77.236595,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-161",
+      "name": "Okhla Bird Sanctuary",
+      "hi": "ओखला बर्ड सैंक्चुरी",
+      "lat": 28.552816,
+      "lng": 77.321564,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-162",
+      "name": "Kalindi Kunj",
+      "hi": "कालिंदी कुंज",
+      "lat": 28.542835,
+      "lng": 77.310173,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-163",
+      "name": "Jasola Vihar Shaheen Bagh",
+      "hi": "जसोला विहार शाहीन बाग",
+      "lat": 28.546005,
+      "lng": 77.296715,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-164",
+      "name": "Okhla Vihar",
+      "hi": "ओखला विहार",
+      "lat": 28.561255,
+      "lng": 77.291916,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-165",
+      "name": "Jamia Millia Islamia",
+      "hi": "जामिया मिल्लिया इस्लामिया",
+      "lat": 28.562944,
+      "lng": 77.286209,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-166",
+      "name": "Sukhdev Vihar",
+      "hi": "सुखदेव विहार",
+      "lat": 28.559887,
+      "lng": 77.275116,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-167",
+      "name": "Okhla NSIC",
+      "hi": "ओखला एनएसआईसी",
+      "lat": 28.554575,
+      "lng": 77.26487,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-168",
+      "name": "Phase-I (Rapid Metro)",
+      "hi": "फेज 1 (रैपिड मेट्रो)",
+      "lat": 28.471981,
+      "lng": 77.094009,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-169",
+      "name": "Sector 42-43 (Rapid Metro)",
+      "hi": "सेक्टर 42-43 (रैपिड मेट्रो)",
+      "lat": 28.458475,
+      "lng": 77.09684,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-170",
+      "name": "Sector 53-54 (Rapid Metro)",
+      "hi": "सेक्टर 53-54 (रैपिड मेट्रो)",
+      "lat": 28.447533,
+      "lng": 77.100487,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-171",
+      "name": "Sector 54 Chowk (Rapid Metro)",
+      "hi": "सेक्टर 54 चौक (रैपिड मेट्रो)",
+      "lat": 28.434212,
+      "lng": 77.104782,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-172",
+      "name": "Sector 55-56 (Rapid Metro)",
+      "hi": "सेक्टर 55-56 (रैपिड मेट्रो)",
+      "lat": 28.424587,
+      "lng": 77.105042,
+      "lines": [
+        "Rapid Metro"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-173",
+      "name": "Majlis Park",
+      "hi": "मजलिस पार्क",
+      "lat": 28.724157,
+      "lng": 77.182068,
+      "lines": [
+        "Pink Line",
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-174",
+      "name": "Shalimar Bagh",
+      "hi": "शालीमार बाग",
+      "lat": 28.70182,
+      "lng": 77.165184,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-175",
+      "name": "Shakurpur",
+      "hi": "शकूरपुर",
+      "lat": 28.685781,
+      "lng": 77.149651,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-176",
+      "name": "Punjabi Bagh West",
+      "hi": "पंजाबी बाग पश्चिम",
+      "lat": 28.672747,
+      "lng": 77.139183,
+      "lines": [
+        "Green Line",
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-177",
+      "name": "ESI Basai Darapur",
+      "hi": "ईएसआई बसई दारापुर",
+      "lat": 28.658159,
+      "lng": 77.127319,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-178",
+      "name": "Mayapuri",
+      "hi": "मायापुरी",
+      "lat": 28.637098,
+      "lng": 77.129738,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-179",
+      "name": "Naraina Vihar",
+      "hi": "नारायणा विहार",
+      "lat": 28.624121,
+      "lng": 77.136482,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-180",
+      "name": "Delhi Cantt.",
+      "hi": "दिल्ली कैंट",
+      "lat": 28.608641,
+      "lng": 77.140373,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-181",
+      "name": "Durgabai Deshmukh South Campus",
+      "hi": "दुर्गाबाई देशमुख साउथ कैंपस",
+      "lat": 28.589376,
+      "lng": 77.169518,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-182",
+      "name": "Nehru Enclave",
+      "hi": "नेहरू एन्क्लेव",
+      "lat": 28.545856,
+      "lng": 77.25116,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-183",
+      "name": "Greater Kailash",
+      "hi": "ग्रेटर कैलाश",
+      "lat": 28.541836,
+      "lng": 77.238243,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-184",
+      "name": "Chirag Delhi",
+      "hi": "चिराग दिल्ली",
+      "lat": 28.541229,
+      "lng": 77.229385,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-185",
+      "name": "Panchsheel Park",
+      "hi": "पंचशील पार्क",
+      "lat": 28.542339,
+      "lng": 77.220512,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-186",
+      "name": "IIT",
+      "hi": "आईआईटी",
+      "lat": 28.547194,
+      "lng": 77.193832,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-187",
+      "name": "RK Puram",
+      "hi": "आर.के. पुरम",
+      "lat": 28.550486,
+      "lng": 77.184952,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-188",
+      "name": "Munirka",
+      "hi": "मुनिरका",
+      "lat": 28.557821,
+      "lng": 77.174026,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-189",
+      "name": "Vasant Vihar",
+      "hi": "वसंत विहार",
+      "lat": 28.558378,
+      "lng": 77.160774,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-190",
+      "name": "Shankar Vihar",
+      "hi": "शंकर विहार",
+      "lat": 28.560787,
+      "lng": 77.140442,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-191",
+      "name": "Terminal 1- IGI Airport",
+      "hi": "टर्मिनल 1-आईजीआई एयरपोर्ट",
+      "lat": 28.565275,
+      "lng": 77.122391,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-192",
+      "name": "Sadar Bazar Cantonment",
+      "hi": "सदर बाजार छावनी",
+      "lat": 28.577108,
+      "lng": 77.111305,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-193",
+      "name": "Palam",
+      "hi": "पालम",
+      "lat": 28.589067,
+      "lng": 77.082954,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-194",
+      "name": "Dashrathpuri",
+      "hi": "दशरथपुरी",
+      "lat": 28.602333,
+      "lng": 77.08255,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-195",
+      "name": "Dabri Mor - Janakpuri South",
+      "hi": "डाबड़ी मोड़-जनकपुरी दक्षिण",
+      "lat": 28.615904,
+      "lng": 77.085258,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-196",
+      "name": "Mundka Industrial Area (MIA)",
+      "hi": "मुंडका इंडस्ट्रियल एरिया (एमआईए)",
+      "lat": 28.683385,
+      "lng": 77.017117,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-197",
+      "name": "Ghevra",
+      "hi": "घेवरा",
+      "lat": 28.685289,
+      "lng": 76.993584,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-198",
+      "name": "Tikri Kalan",
+      "hi": "टिकरी कलां",
+      "lat": 28.686899,
+      "lng": 76.977249,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-199",
+      "name": "Tikri Border",
+      "hi": "टिकरी बॉर्डर",
+      "lat": 28.687876,
+      "lng": 76.963783,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-200",
+      "name": "Pandit Shree Ram Sharma",
+      "hi": "पंडित श्री राम शर्मा",
+      "lat": 28.689213,
+      "lng": 76.951088,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-201",
+      "name": "Bahadurgarh City",
+      "hi": "बहादुरगढ़ सिटी",
+      "lat": 28.690784,
+      "lng": 76.935265,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-202",
+      "name": "Brigadier Hoshiar Singh",
+      "hi": "ब्रिगेडियर होशियार सिंह",
+      "lat": 28.697428,
+      "lng": 76.919128,
+      "lines": [
+        "Green Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-203",
+      "name": "Sir M. Vishweshwaraiah Moti Bagh",
+      "hi": "सर एम. विश्वेश्वरैया मोती बाग",
+      "lat": 28.578529,
+      "lng": 77.175713,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-204",
+      "name": "Bhikaji Cama Place",
+      "hi": "भीकाजी कामा प्लेस",
+      "lat": 28.570208,
+      "lng": 77.187866,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-205",
+      "name": "Sarojini Nagar",
+      "hi": "सरोजिनी नगर",
+      "lat": 28.575794,
+      "lng": 77.198077,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-206",
+      "name": "South Extension",
+      "hi": "साउथ एक्सटेंशन",
+      "lat": 28.5686,
+      "lng": 77.219818,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-207",
+      "name": "Trilokpuri Sanjay Lake",
+      "hi": "त्रिलोकपुरी-संजय लेक",
+      "lat": 28.613506,
+      "lng": 77.308678,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-208",
+      "name": "East Vinod Nagar - Mayur Vihar-II",
+      "hi": "ईस्ट विनोद नगर-मयूर विहार-2",
+      "lat": 28.620052,
+      "lng": 77.305588,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-209",
+      "name": "Mandawali - West Vinod Nagar",
+      "hi": "मंडावली-वेस्ट विनोद नगर",
+      "lat": 28.624861,
+      "lng": 77.304146,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-210",
+      "name": "IP Extension",
+      "hi": "आई.पी. एक्सटेंशन",
+      "lat": 28.631599,
+      "lng": 77.310898,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-211",
+      "name": "Karkarduma Court",
+      "hi": "कड़कड़डूमा कोर्ट",
+      "lat": 28.6536,
+      "lng": 77.295788,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-212",
+      "name": "Krishna Nagar",
+      "hi": "कृष्णा नगर",
+      "lat": 28.65782,
+      "lng": 77.290306,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-213",
+      "name": "East Azad Nagar",
+      "hi": "ईस्ट आजाद नगर",
+      "lat": 28.665043,
+      "lng": 77.284599,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-214",
+      "name": "Jafrabad",
+      "hi": "जाफराबाद",
+      "lat": 28.682943,
+      "lng": 77.27507,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-215",
+      "name": "Maujpur - Babarpur",
+      "hi": "मौजपुर-बाबरपुर",
+      "lat": 28.692057,
+      "lng": 77.280922,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-216",
+      "name": "Gokulpuri",
+      "hi": "गोकुलपुरी",
+      "lat": 28.703009,
+      "lng": 77.286301,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-217",
+      "name": "Johri Enclave",
+      "hi": "जौहरी एन्क्लेव",
+      "lat": 28.713297,
+      "lng": 77.290154,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-218",
+      "name": "Shiv Vihar",
+      "hi": "शिव विहार",
+      "lat": 28.721863,
+      "lng": 77.289635,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-219",
+      "name": "Sant Surdas (Sihi)",
+      "hi": "संत सूरदास (सीही)",
+      "lat": 28.354666,
+      "lng": 77.316261,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-220",
+      "name": "Raja Nahar Singh (Ballabhgarh)",
+      "hi": "राजा नाहर सिंह (बल्लभगढ़)",
+      "lat": 28.340005,
+      "lng": 77.316479,
+      "lines": [
+        "Violet Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-221",
+      "name": "Vinobapuri",
+      "hi": "विनोबापुरी",
+      "lat": 28.566179,
+      "lng": 77.249367,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-222",
+      "name": "Ashram",
+      "hi": "आश्रम",
+      "lat": 28.572621,
+      "lng": 77.258824,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-223",
+      "name": "Sarai Kale Khan - Nizamuddin",
+      "hi": "सराय काले खां-निजामुद्दीन",
+      "lat": 28.589827,
+      "lng": 77.257047,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-224",
+      "name": "Shree Ram Mandir Mayur Vihar",
+      "hi": "श्री राम मंदिर मयूर विहार",
+      "lat": 28.606598,
+      "lng": 77.296326,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-225",
+      "name": "Shaheed Sthal (New Bus Adda)",
+      "hi": "शहीद स्थल (नया बस अड्डा)",
+      "lat": 28.670177,
+      "lng": 77.416031,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-226",
+      "name": "Hindon River",
+      "hi": "हिंडन रिवर",
+      "lat": 28.673508,
+      "lng": 77.40654,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-227",
+      "name": "Arthala",
+      "hi": "अर्थला",
+      "lat": 28.6772,
+      "lng": 77.391876,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-228",
+      "name": "Mohan Nagar",
+      "hi": "मोहन नगर",
+      "lat": 28.67856,
+      "lng": 77.384209,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-229",
+      "name": "Shyam Park",
+      "hi": "श्याम पार्क",
+      "lat": 28.678217,
+      "lng": 77.370911,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-230",
+      "name": "Major Mohit Sharma Rajendra Nagar",
+      "hi": "मेजर मोहित शर्मा राजेन्द्र नगर",
+      "lat": 28.678095,
+      "lng": 77.359528,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-231",
+      "name": "Raj Bagh",
+      "hi": "राज बाग",
+      "lat": 28.677122,
+      "lng": 77.346466,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-232",
+      "name": "Shaheed Nagar",
+      "hi": "शहीद नगर",
+      "lat": 28.676615,
+      "lng": 77.333809,
+      "lines": [
+        "Red Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-233",
+      "name": "Noida Sector 34",
+      "hi": "नोएडा सेक्टर 34",
+      "lat": 28.580229,
+      "lng": 77.363518,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-234",
+      "name": "Noida Sector 52",
+      "hi": "नोएडा सेक्टर 52",
+      "lat": 28.586849,
+      "lng": 77.372749,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-235",
+      "name": "Noida Sector 61",
+      "hi": "नोएडा सेक्टर 61",
+      "lat": 28.597677,
+      "lng": 77.372368,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-236",
+      "name": "Noida Sector 59",
+      "hi": "नोएडा सेक्टर 59",
+      "lat": 28.609089,
+      "lng": 77.372955,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-237",
+      "name": "Noida Sector 62",
+      "hi": "नोएडा सेक्टर 62",
+      "lat": 28.616991,
+      "lng": 77.373611,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-238",
+      "name": "Noida Electronic City",
+      "hi": "नोएडा इलेक्ट्रॉनिक सिटी",
+      "lat": 28.628685,
+      "lng": 77.375229,
+      "lines": [
+        "Blue Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-239",
+      "name": "Nangli",
+      "hi": "नंगली",
+      "lat": 28.61722,
+      "lng": 77.010345,
+      "lines": [
+        "Grey Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-240",
+      "name": "Najafgarh",
+      "hi": "नजफगढ़",
+      "lat": 28.613316,
+      "lng": 76.986259,
+      "lines": [
+        "Grey Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-241",
+      "name": "Dhansa Bus Stand",
+      "hi": "ढाँसा बस स्टैंड",
+      "lat": 28.611858,
+      "lng": 76.975426,
+      "lines": [
+        "Grey Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-242",
+      "name": "Yashobhoomi Dwarka Sector - 25",
+      "hi": "यशोभूमि द्वारका सेक्टर 25",
+      "lat": 28.55212,
+      "lng": 77.04347,
+      "lines": [
+        "Airport Express"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-243",
+      "name": "Krishna Park Extension",
+      "hi": "कृष्णा पार्क एक्सटेंशन",
+      "lat": 28.647771,
+      "lng": 77.084394,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-244",
+      "name": "Burari",
+      "hi": "बुराड़ी",
+      "lat": 28.72996,
+      "lng": 77.19955,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-245",
+      "name": "Jharoda Majra",
+      "hi": "झड़ौदा माजरा",
+      "lat": 28.72497,
+      "lng": 77.21372,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-246",
+      "name": "Jagatpur-Wazirabad",
+      "hi": "जगतपुर-वजीराबाद",
+      "lat": 28.721133,
+      "lng": 77.224005,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-247",
+      "name": "Nanaksar-Sonia Vihar",
+      "hi": "नानकसर-सोनिया विहार",
+      "lat": 28.708722,
+      "lng": 77.242494,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-248",
+      "name": "Khajuri Khas",
+      "hi": "खजूरी खास",
+      "lat": 28.705226,
+      "lng": 77.254457,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-249",
+      "name": "Bhajanpura",
+      "hi": "भजनपुरा",
+      "lat": 28.703603,
+      "lng": 77.262643,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-250",
+      "name": "Yamuna Vihar",
+      "hi": "यमुना विहार",
+      "lat": 28.702361,
+      "lng": 77.277317,
+      "lines": [
+        "Pink Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-251",
+      "name": "Bhalaswa",
+      "hi": "भलस्वा",
+      "lat": 28.736967,
+      "lng": 77.168076,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-252",
+      "name": "Haiderpur Village",
+      "hi": "हैदरपुर गाँव",
+      "lat": 28.72503,
+      "lng": 77.14226,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-253",
+      "name": "Uttari Pitampura-Prashant Vihar",
+      "hi": "उत्तरी पीतमपुरा-प्रशांत विहार",
+      "lat": 28.71306,
+      "lng": 77.13879,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-254",
+      "name": "Deepali Chowk",
+      "hi": "दीपाली चौक",
+      "lat": 28.69823,
+      "lng": 77.11896,
+      "lines": [
+        "Magenta Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-255",
+      "name": "Noida Sector 51",
+      "hi": "नोएडा सेक्टर 51",
+      "lat": 28.585548,
+      "lng": 77.375374,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-256",
+      "name": "Noida Sector 50",
+      "hi": "नोएडा सेक्टर 50",
+      "lat": 28.574547,
+      "lng": 77.378357,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-257",
+      "name": "Noida Sector 76",
+      "hi": "नोएडा सेक्टर 76",
+      "lat": 28.565445,
+      "lng": 77.37973,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-258",
+      "name": "Noida Sector 101",
+      "hi": "नोएडा सेक्टर 101",
+      "lat": 28.556065,
+      "lng": 77.385056,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-259",
+      "name": "Noida Sector 81",
+      "hi": "नोएडा सेक्टर 81",
+      "lat": 28.549259,
+      "lng": 77.390099,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-260",
+      "name": "NSEZ",
+      "hi": "एनएसईजेड",
+      "lat": 28.532248,
+      "lng": 77.394951,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-261",
+      "name": "Noida Sector 83",
+      "hi": "नोएडा सेक्टर 83",
+      "lat": 28.522284,
+      "lng": 77.396477,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-262",
+      "name": "Noida Sector 137",
+      "hi": "नोएडा सेक्टर 137",
+      "lat": 28.510817,
+      "lng": 77.403625,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-263",
+      "name": "Noida Sector 142",
+      "hi": "नोएडा सेक्टर 142",
+      "lat": 28.498999,
+      "lng": 77.412567,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-264",
+      "name": "Noida Sector 143",
+      "hi": "नोएडा सेक्टर 143",
+      "lat": 28.494246,
+      "lng": 77.422318,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-265",
+      "name": "Noida Sector 144",
+      "hi": "नोएडा सेक्टर 144",
+      "lat": 28.486376,
+      "lng": 77.432968,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-266",
+      "name": "Noida Sector 145",
+      "hi": "नोएडा सेक्टर 145",
+      "lat": 28.47913,
+      "lng": 77.442307,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-267",
+      "name": "Noida Sector 146",
+      "hi": "नोएडा सेक्टर 146",
+      "lat": 28.468822,
+      "lng": 77.455101,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-268",
+      "name": "Noida Sector 147",
+      "hi": "नोएडा सेक्टर 147",
+      "lat": 28.4594,
+      "lng": 77.465965,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-269",
+      "name": "Noida Sector 148",
+      "hi": "नोएडा सेक्टर 148",
+      "lat": 28.448021,
+      "lng": 77.476692,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-270",
+      "name": "Knowledge Park II",
+      "hi": "नॉलेज पार्क 2",
+      "lat": 28.456865,
+      "lng": 77.500298,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-271",
+      "name": "Pari Chowk",
+      "hi": "परी चौक",
+      "lat": 28.463331,
+      "lng": 77.508308,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-272",
+      "name": "Alpha 1",
+      "hi": "अल्फा 1",
+      "lat": 28.470879,
+      "lng": 77.512718,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-273",
+      "name": "Delta 1",
+      "hi": "डेल्टा 1",
+      "lat": 28.478374,
+      "lng": 77.525581,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-274",
+      "name": "GNIDA Office",
+      "hi": "जीएनआईडीए ऑफिस",
+      "lat": 28.484531,
+      "lng": 77.536621,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "DM-275",
+      "name": "Depot Station",
+      "hi": "डिपो स्टेशन",
+      "lat": 28.488651,
+      "lng": 77.544075,
+      "lines": [
+        "Aqua Line"
+      ],
+      "aliases": []
+    }
+  ]
+}

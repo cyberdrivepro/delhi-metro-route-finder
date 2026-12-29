@@ -1,0 +1,305 @@
+{
+  "schemaVersion": "3.0.0",
+  "datasetVersion": "2026-12-24",
+  "source": "Delhi Metro station platform signage reference (interchange hubs)",
+  "lastUpdated": "2026-12-28",
+  "verificationStatus": "verified_major_interchanges",
+  "note": "Verified platform assignments per line and travel direction tokens for major Delhi Metro interchange hubs; check station overhead LED boards for operational overrides.",
+  "platforms": {
+    "DM-018": {
+      "Red Line": [
+        { "pf": "1", "tokens": ["rohini", "dr. baba saheb", "rithala"] },
+        { "pf": "2", "tokens": ["kohat", "netaji", "inderlok", "kashmere", "welcome", "shahdara", "dilshad", "shaheed"] }
+      ],
+      "Magenta Line": [
+        { "pf": "3", "tokens": ["deepali", "dabri", "palam", "terminal 1", "hauz khas", "kalkaji", "botanical", "janakpuri"] },
+        { "pf": "4", "tokens": ["pitampura", "haiderpur", "bhalaswa", "majlis"] }
+      ]
+    },
+    "DM-038": {
+      "Yellow Line": [
+        { "pf": "1", "tokens": ["rohini sector", "samaypur", "badli"] },
+        { "pf": "2", "tokens": ["jahangirpuri", "adarsh", "azadpur", "kashmere", "new delhi", "rajiv chowk", "hauz khas", "millennium"] }
+      ],
+      "Magenta Line": [
+        { "pf": "3", "tokens": ["haiderpur village", "pitampura", "deepali", "madhuban", "palam", "hauz khas", "kalkaji", "botanical", "janakpuri"] },
+        { "pf": "4", "tokens": ["bhalaswa", "majlis"] }
+      ]
+    },
+    "DM-049": {
+      "Yellow Line": [
+        { "pf": "1", "tokens": ["rajiv chowk", "patel chowk", "central secretariat", "ina", "hauz khas", "saket", "gurugram", "millennium"] },
+        { "pf": "2", "tokens": ["chawri", "chandni", "kashmere", "civil lines", "vishwavidyalaya", "azadpur", "samaypur", "badli"] }
+      ],
+      "Airport Express": [
+        { "pf": "3", "tokens": ["shivaji", "dhaula kuan", "aerocity", "igi", "dwarka", "yashobhoomi"] }
+      ]
+    },
+    "DM-050": {
+      "Yellow Line": [
+        { "pf": "1", "tokens": ["gurugram", "millennium", "huda", "hauz khas", "saket", "qutab", "patel chowk", "central secretariat", "ina"] },
+        { "pf": "2", "tokens": ["samaypur", "badli", "kashmere", "new delhi", "chawri", "chandni", "azadpur", "vishwavidyalaya"] }
+      ],
+      "Blue Line": [
+        { "pf": "3", "tokens": ["noida", "vaishali", "mandi house", "yamuna bank", "akshardham", "anand vihar", "karkarduma", "botanical", "barakhamba"] },
+        { "pf": "4", "tokens": ["dwarka", "karol bagh", "kirti nagar", "rajouri", "janakpuri", "rk ashram", "ramakrishna"] }
+      ]
+    },
+    "DM-008": {
+      "Yellow Line": [
+        { "pf": "1", "tokens": ["gurugram", "millennium", "rajiv chowk", "new delhi", "chandni", "chawri", "hauz khas"] },
+        { "pf": "2", "tokens": ["samaypur", "badli", "civil lines", "vishwavidyalaya", "azadpur", "jahangirpuri"] }
+      ],
+      "Red Line": [
+        { "pf": "3", "tokens": ["rithala", "tis hazari", "inderlok", "netaji", "rohini"] },
+        { "pf": "4", "tokens": ["shaheed", "new bus adda", "dilshad", "shastri park", "welcome", "shahdara"] }
+      ],
+      "Violet Line": [
+        { "pf": "5", "tokens": ["ballabhgarh", "raja nahar", "mandi house", "central secretariat", "lajpat", "kalkaji", "lal quila", "ito"] },
+        { "pf": "6", "tokens": ["kashmere"] }
+      ]
+    },
+    "DM-092": {
+      "Blue Line": [
+        { "pf": "1", "tokens": ["noida", "vaishali", "yamuna bank", "akshardham", "anand vihar", "botanical", "indraprastha", "supreme court"] },
+        { "pf": "2", "tokens": ["dwarka", "rajiv chowk", "barakhamba", "karol bagh", "kirti nagar", "janakpuri"] }
+      ],
+      "Violet Line": [
+        { "pf": "3", "tokens": ["ballabhgarh", "raja nahar", "central secretariat", "janpath", "lajpat", "kalkaji"] },
+        { "pf": "4", "tokens": ["kashmere", "ito", "delhi gate", "jama masjid", "lal quila"] }
+      ]
+    },
+    "DM-059": {
+      "Yellow Line": [
+        { "pf": "1", "tokens": ["gurugram", "millennium", "malviya", "saket", "qutab", "chhatarpur", "sikanderpur"] },
+        { "pf": "2", "tokens": ["samaypur", "badli", "green park", "aiims", "ina", "rajiv chowk", "kashmere", "new delhi"] }
+      ],
+      "Magenta Line": [
+        { "pf": "3", "tokens": ["botanical", "kalkaji", "nehru enclave", "panchsheel", "chirag", "okhla", "jamia"] },
+        { "pf": "4", "tokens": ["janakpuri", "krishna park", "iit", "munirka", "vasant", "terminal 1", "palam"] }
+      ]
+    },
+    "DM-052": {
+      "Yellow Line": [
+        { "pf": "1", "tokens": ["gurugram", "millennium", "ina", "hauz khas", "lok kalyan", "seva teerth"] },
+        { "pf": "2", "tokens": ["samaypur", "badli", "patel chowk", "rajiv chowk", "new delhi", "kashmere"] }
+      ],
+      "Violet Line": [
+        { "pf": "3", "tokens": ["kashmere", "janpath", "mandi house", "ito", "lal quila"] },
+        { "pf": "4", "tokens": ["ballabhgarh", "raja nahar", "khan market", "lajpat", "kalkaji", "badarpur"] }
+      ]
+    },
+    "DM-041": {
+      "Yellow Line": [
+        { "pf": "1", "tokens": ["gurugram", "millennium", "model town", "vishwavidyalaya", "kashmere", "rajiv chowk", "new delhi"] },
+        { "pf": "2", "tokens": ["samaypur", "badli", "adarsh nagar", "jahangirpuri", "haiderpur"] }
+      ],
+      "Pink Line": [
+        { "pf": "3", "tokens": ["welcome", "shiv vihar", "maujpur", "karkarduma", "anand vihar", "khajuri", "burari", "bhajanpura"] },
+        { "pf": "4", "tokens": ["majlis", "netaji", "rajouri", "shalimar", "punjabi bagh", "ina", "lajpat"] }
+      ]
+    },
+    "DM-005": {
+      "Red Line": [
+        { "pf": "1", "tokens": ["seelampur", "shastri park", "kashmere", "inderlok", "rithala"] },
+        { "pf": "2", "tokens": ["shahdara", "mansarovar", "jhilmil", "dilshad", "shaheed", "new bus adda"] }
+      ],
+      "Pink Line": [
+        { "pf": "3", "tokens": ["jafrabad", "maujpur", "yamuna vihar", "bhajanpura", "khajuri", "nanaksar", "jagatpur", "jharoda", "burari", "azadpur", "majlis"] },
+        { "pf": "4", "tokens": ["east azad", "krishna nagar", "karkarduma court", "karkarduma", "anand vihar", "ip extension", "mayur vihar", "lajpat", "shiv vihar"] }
+      ]
+    },
+    "DM-074": {
+      "Blue Line Branch": [
+        { "pf": "1", "tokens": ["kaushambi", "vaishali"] },
+        { "pf": "2", "tokens": ["karkarduma", "preet vihar", "nirman vihar", "laxmi nagar", "yamuna bank", "rajiv chowk", "dwarka"] }
+      ],
+      "Pink Line": [
+        { "pf": "3", "tokens": ["karkarduma", "karkarduma court", "krishna nagar", "east azad", "welcome", "jafrabad", "maujpur", "khajuri", "azadpur", "majlis"] },
+        { "pf": "4", "tokens": ["ip extension", "mandawali", "vinod nagar", "trilokpuri", "mayur vihar", "sarai kale", "ashram", "lajpat", "ina"] }
+      ]
+    },
+    "DM-075": {
+      "Blue Line Branch": [
+        { "pf": "1", "tokens": ["anand vihar", "kaushambi", "vaishali"] },
+        { "pf": "2", "tokens": ["preet vihar", "nirman vihar", "laxmi nagar", "yamuna bank", "mandi house", "rajiv chowk", "dwarka"] }
+      ],
+      "Pink Line": [
+        { "pf": "3", "tokens": ["karkarduma court", "krishna nagar", "east azad", "welcome", "jafrabad", "maujpur", "yamuna vihar", "bhajanpura", "khajuri", "nanaksar", "burari", "azadpur", "majlis", "shalimar", "netaji"] },
+        { "pf": "4", "tokens": ["anand vihar", "ip extension", "mandawali", "vinod nagar", "trilokpuri", "mayur vihar", "shree ram", "sarai kale", "ashram", "vinobapuri", "lajpat", "ina", "shiv vihar", "gokulpuri", "johri"] }
+      ]
+    },
+    "DM-081": {
+      "Blue Line": [
+        { "pf": "1", "tokens": ["noida", "golf course", "city centre", "electronic"] },
+        { "pf": "2", "tokens": ["dwarka", "vaishali", "sector 18", "sector 16", "akshardham", "yamuna bank", "rajiv chowk"] }
+      ],
+      "Magenta Line": [
+        { "pf": "3", "tokens": ["botanical"] },
+        { "pf": "4", "tokens": ["janakpuri", "krishna park", "okhla", "kalindi", "kalkaji", "hauz khas", "iit"] }
+      ]
+    },
+    "DM-108": {
+      "Blue Line": [
+        { "pf": "1", "tokens": ["noida", "vaishali", "janakpuri east", "tilak", "rajouri", "rajiv chowk"] },
+        { "pf": "2", "tokens": ["dwarka", "uttam nagar", "nawada", "dwarka mor"] }
+      ],
+      "Magenta Line": [
+        { "pf": "3", "tokens": ["botanical", "dabri", "palam", "terminal 1", "hauz khas", "kalkaji"] },
+        { "pf": "4", "tokens": ["krishna park", "janakpuri"] }
+      ]
+    },
+    "DM-113": {
+      "Blue Line": [
+        { "pf": "1", "tokens": ["dwarka mor", "nawada", "uttam nagar", "janakpuri", "rajouri", "kirti nagar", "rajiv chowk", "noida", "vaishali"] },
+        { "pf": "2", "tokens": ["dwarka sector", "dwarka sector - 14", "dwarka sector - 21"] }
+      ]
+    },
+    "DM-121": {
+      "Blue Line": [
+        { "pf": "2", "tokens": ["dwarka sector", "dwarka - kakrola", "janakpuri", "rajouri", "rajiv chowk", "noida", "vaishali"] }
+      ],
+      "Airport Express": [
+        { "pf": "3", "tokens": ["igi", "aerocity", "dhaula kuan", "shivaji", "new delhi"] },
+        { "pf": "4", "tokens": ["yashobhoomi"] }
+      ]
+    },
+    "DM-127": {
+      "Violet Line": [
+        { "pf": "1", "tokens": ["ballabhgarh", "raja nahar", "moolchand", "kalkaji", "badarpur", "nehru place"] },
+        { "pf": "2", "tokens": ["kashmere", "jangpura", "khan market", "central secretariat", "mandi house"] }
+      ],
+      "Pink Line": [
+        { "pf": "3", "tokens": ["shiv vihar", "anand vihar", "vinobapuri", "ashram", "mayur vihar", "karkarduma", "welcome"] },
+        { "pf": "4", "tokens": ["majlis", "south extension", "ina", "sarojini", "rajouri", "netaji"] }
+      ]
+    },
+    "DM-056": {
+      "Yellow Line": [
+        { "pf": "1", "tokens": ["gurugram", "millennium", "aiims", "green park", "hauz khas", "saket"] },
+        { "pf": "2", "tokens": ["samaypur", "badli", "jor bagh", "central secretariat", "rajiv chowk", "kashmere"] }
+      ],
+      "Pink Line": [
+        { "pf": "3", "tokens": ["shiv vihar", "anand vihar", "lajpat", "south extension", "mayur vihar"] },
+        { "pf": "4", "tokens": ["majlis", "sarojini", "bhikaji", "durgabai", "rajouri", "netaji"] }
+      ]
+    },
+    "DM-103": {
+      "Blue Line": [
+        { "pf": "1", "tokens": ["noida", "vaishali", "ramesh nagar", "moti nagar", "kirti nagar", "rajiv chowk"] },
+        { "pf": "2", "tokens": ["dwarka", "tagore", "subhash", "tilak", "janakpuri"] }
+      ],
+      "Pink Line": [
+        { "pf": "3", "tokens": ["lajpat", "mayapuri", "naraina", "delhi cantt", "durgabai", "ina"] },
+        { "pf": "4", "tokens": ["majlis", "punjabi bagh west", "shakurpur", "netaji", "azadpur"] }
+      ]
+    },
+    "DM-016": {
+      "Red Line": [
+        { "pf": "1", "tokens": ["rithala", "kohat", "madhuban", "rohini"] },
+        { "pf": "2", "tokens": ["shaheed", "dilshad", "keshav puram", "inderlok", "kashmere", "welcome"] }
+      ],
+      "Pink Line": [
+        { "pf": "3", "tokens": ["rajouri", "lajpat", "shakurpur", "punjabi bagh west", "ina"] },
+        { "pf": "4", "tokens": ["majlis", "shalimar", "azadpur", "welcome", "karkarduma", "shiv vihar"] }
+      ]
+    },
+    "DM-013": {
+      "Red Line": [
+        { "pf": "1", "tokens": ["rithala", "kanhaiya", "netaji", "rohini"] },
+        { "pf": "2", "tokens": ["shaheed", "dilshad", "shastri nagar", "kashmere", "welcome"] }
+      ],
+      "Green Line": [
+        { "pf": "3", "tokens": ["bahadurgarh", "brigadier", "ashok park", "punjabi bagh", "mundka", "kirti nagar"] }
+      ]
+    },
+    "DM-089": {
+      "Blue Line": [
+        { "pf": "1", "tokens": ["noida", "akshardham", "mayur vihar", "botanical"] },
+        { "pf": "2", "tokens": ["dwarka", "indraprastha", "mandi house", "rajiv chowk"] }
+      ],
+      "Blue Line Branch": [
+        { "pf": "3", "tokens": ["vaishali", "laxmi nagar", "nirman vihar", "karkarduma", "anand vihar"] },
+        { "pf": "4", "tokens": ["dwarka", "indraprastha", "mandi house", "rajiv chowk"] }
+      ]
+    },
+    "DM-100": {
+      "Blue Line": [
+        { "pf": "1", "tokens": ["noida", "vaishali", "shadipur", "patel nagar", "karol bagh", "rajiv chowk"] },
+        { "pf": "2", "tokens": ["dwarka", "moti nagar", "rajouri", "janakpuri"] }
+      ],
+      "Green Line": [
+        { "pf": "3", "tokens": ["inderlok", "satguru", "ashok park", "bahadurgarh"] }
+      ]
+    },
+    "DM-068": {
+      "Yellow Line": [
+        { "pf": "1", "tokens": ["gurugram", "millennium", "mg road", "iffco"] },
+        { "pf": "2", "tokens": ["samaypur", "badli", "guru dronacharya", "arjan garh", "hauz khas", "rajiv chowk"] }
+      ]
+    },
+    "DM-148": {
+      "Rapid Metro": [
+        { "pf": "1", "tokens": ["sector 55", "sector 54", "sector 42", "phase-i", "phase 1"] },
+        { "pf": "2", "tokens": ["phase 2", "phase 3", "cyber city", "belvedere", "moulsari"] }
+      ]
+    },
+    "DM-087": {
+      "Blue Line": [
+        { "pf": "1", "tokens": ["noida", "new ashok", "mayur vihar extension", "botanical"] },
+        { "pf": "2", "tokens": ["dwarka", "akshardham", "yamuna bank", "rajiv chowk"] }
+      ],
+      "Pink Line": [
+        { "pf": "3", "tokens": ["majlis", "sarai kale", "ashram", "lajpat", "ina"] },
+        { "pf": "4", "tokens": ["shiv vihar", "shree ram", "trilokpuri", "ip extension", "karkarduma", "anand vihar", "welcome"] }
+      ]
+    },
+    "DM-131": {
+      "Violet Line": [
+        { "pf": "1", "tokens": ["ballabhgarh", "raja nahar", "govind puri", "okhla", "sarita", "badarpur"] },
+        { "pf": "2", "tokens": ["kashmere", "nehru place", "lajpat", "central secretariat", "mandi house"] }
+      ],
+      "Magenta Line": [
+        { "pf": "3", "tokens": ["botanical", "okhla nsic", "jamia", "kalindi"] },
+        { "pf": "4", "tokens": ["janakpuri", "nehru enclave", "greater kailash", "hauz khas", "iit"] }
+      ]
+    },
+    "DM-176": {
+      "Pink Line": [
+        { "pf": "1", "tokens": ["esi basai", "basai darapur", "rajouri", "mayapuri", "naraina", "delhi cantt", "durgabai", "ina", "lajpat", "anand vihar", "shiv vihar"] },
+        { "pf": "2", "tokens": ["shakurpur", "netaji", "shalimar", "azadpur", "majlis"] }
+      ]
+    },
+    "DM-211": {
+      "Pink Line": [
+        { "pf": "1", "tokens": ["krishna nagar", "east azad", "welcome", "jafrabad", "maujpur", "khajuri", "azadpur", "majlis"] },
+        { "pf": "2", "tokens": ["karkarduma", "anand vihar", "ip extension", "mayur vihar", "lajpat", "ina", "shiv vihar"] }
+      ]
+    },
+    "DM-212": {
+      "Pink Line": [
+        { "pf": "1", "tokens": ["east azad", "welcome", "jafrabad", "maujpur", "khajuri", "azadpur", "majlis"] },
+        { "pf": "2", "tokens": ["karkarduma court", "karkarduma", "anand vihar", "mayur vihar", "lajpat", "shiv vihar"] }
+      ]
+    },
+    "DM-213": {
+      "Pink Line": [
+        { "pf": "1", "tokens": ["welcome", "jafrabad", "maujpur", "khajuri", "azadpur", "majlis"] },
+        { "pf": "2", "tokens": ["krishna nagar", "karkarduma court", "karkarduma", "anand vihar", "mayur vihar", "lajpat", "shiv vihar"] }
+      ]
+    },
+    "DM-215": {
+      "Pink Line": [
+        { "pf": "1", "tokens": ["jafrabad", "welcome", "east azad", "krishna nagar", "karkarduma court", "karkarduma", "anand vihar", "mayur vihar", "lajpat", "ina"] },
+        { "pf": "2", "tokens": ["yamuna vihar", "bhajanpura", "khajuri", "nanaksar", "jagatpur", "jharoda", "burari", "majlis", "azadpur"] },
+        { "pf": "3", "tokens": ["gokulpuri", "johri", "shiv vihar"] }
+      ]
+    },
+    "DM-248": {
+      "Pink Line": [
+        { "pf": "1", "tokens": ["nanaksar", "sonia vihar", "jagatpur", "jharoda", "burari", "majlis", "azadpur", "netaji", "shakurpur"] },
+        { "pf": "2", "tokens": ["bhajanpura", "yamuna vihar", "maujpur", "jafrabad", "welcome", "east azad", "krishna nagar", "karkarduma court", "karkarduma", "anand vihar", "mayur vihar", "lajpat", "shiv vihar"] }
+      ]
+    }
+  }
+}
